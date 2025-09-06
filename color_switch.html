@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        text-align: center;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        transition: background-color 0.5s ease;
+    }
+    button{
+        padding:10px;
+        margin:10px;
+        font-size:20px;
+        font-weight:bold;
+        cursor:pointer;
+        border-radius: 20px;
+        width: 150px;
+        height: 80px;
+        text-decoration: none;
+        display: inline-block;
+        border: none;
+        transition: all 0.3s ease;
+        transform: scale(1);
+    }
+    button:hover{
+        transform: scale(1.1);
+        box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+    }
+    button:active{
+        transform: scale(0.95);
+    }
+    #btn1{
+        background-color:red;
+        color:white;
+    }
+    #btn2{
+        background-color:green;
+        color:white;
+    }
+    #btn3{
+        background-color:blue;
+        color:white;
+    }
+    #btn4{
+        background-color:yellow;
+        color:black;
+    }
+    .container{
+        animation: fadeIn 1s ease-in;
+    }
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(-20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+</style>
+<body>
+    <div class="container"> 
+        <button id="btn1">Red</button>
+        <button id="btn2">Green</button>
+        <button id="btn3">Blue</button>
+        <button id="btn4">Yellow</button>
+    </div>
+   <script>
+       const btn1=document.getElementById('btn1');
+       const btn2=document.getElementById('btn2');
+       const btn3=document.getElementById('btn3');
+       const btn4=document.getElementById('btn4');
+       btn1.addEventListener('click',function(){
+           document.body.style.backgroundColor='red';
+        
+       });
+       btn2.addEventListener('click',function(){
+           document.body.style.backgroundColor='green';
+           
+       });
+       btn3.addEventListener('click',function(){
+           document.body.style.backgroundColor='blue';
+       });
+         btn4.addEventListener('click',function(){
+              document.body.style.backgroundColor='yellow';
+         });
+   </script>
+
+</body>
+</html>
